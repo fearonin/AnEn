@@ -144,6 +144,7 @@
     <string name="about_description">Мощный инструмент для быстрого сохранения слов</string>
     <string name="about_license">Лицензия</string>
     <string name="about_license_text">Это приложение лицензировано под лицензией GNU GPLv3.</string>
+    <string name="about_credits">Создано и поддерживается fearonin</string>
 
     <!-- ========================================== -->
     <!-- GLOBAL DIALOGS & BUTTONS                   -->

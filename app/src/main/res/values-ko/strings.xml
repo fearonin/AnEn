@@ -144,6 +144,7 @@
     <string name="about_description">단어를 빠르게 저장할 수 있는 강력한 도구</string>
     <string name="about_license">라이선스</string>
     <string name="about_license_text">이 애플리케이션은 GNU GPLv3 라이선스에 따라 라이선스가 부여됩니다.</string>
+    <string name="about_credits">fearonin에 의해 제작 및 관리됨</string>
 
     <!-- ========================================== -->
     <!-- GLOBAL DIALOGS & BUTTONS                   -->

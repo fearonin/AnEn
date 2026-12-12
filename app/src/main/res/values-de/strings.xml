@@ -113,6 +113,7 @@
     <string name="about_description">Ein leistungsstarkes Tool zum schnellen Speichern von Wörtern</string>
     <string name="about_license">Lizenz</string>
     <string name="about_license_text">Diese Anwendung ist unter der GNU GPLv3-Lizenz lizenziert.</string>
+    <string name="about_credits">Erstellt und gepflegt von fearonin</string>
 
     <string name="btn_close">Schließen</string>
     <string name="btn_ok">OK</string>

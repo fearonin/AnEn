@@ -886,8 +886,9 @@ class MainActivity : AppCompatActivity() {
             
             ${getString(R.string.about_description)}
             
-            ${getString(R.string.about_license)}
+            ${getString(R.string.about_credits)}
             
+            ${getString(R.string.about_license)}
             ${getString(R.string.about_license_text)}
         """.trimIndent()
 

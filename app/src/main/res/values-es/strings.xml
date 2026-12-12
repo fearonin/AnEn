@@ -113,6 +113,7 @@
     <string name="about_description">Una herramienta poderosa para guardar palabras rápidamente</string>
     <string name="about_license">Licencia</string>
     <string name="about_license_text">Esta aplicación está licenciada bajo la Licencia GNU GPLv3.</string>
+    <string name="about_credits">Creado y mantenido por fearonin</string>
 
     <string name="btn_close">Cerrar</string>
     <string name="btn_ok">OK</string>

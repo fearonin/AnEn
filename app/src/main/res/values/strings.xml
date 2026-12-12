@@ -144,6 +144,7 @@
     <string name="about_description">A powerful tool for quick word saving</string>
     <string name="about_license">License</string>
     <string name="about_license_text">This application is licensed under the GNU GPLv3 License.</string>
+    <string name="about_credits">Created and maintained by fearonin</string>
 
     <!-- ========================================== -->
     <!-- GLOBAL DIALOGS & BUTTONS                   -->

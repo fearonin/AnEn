@@ -113,6 +113,7 @@
     <string name="about_description">単語を素早く保存するための強力なツール</string>
     <string name="about_license">ライセンス</string>
     <string name="about_license_text">このアプリケーションはGNU GPLv3ライセンスの下でライセンスされています。</string>
+    <string name="about_credits">fearonin によって作成および管理されています</string>
 
     <string name="btn_close">閉じる</string>
     <string name="btn_ok">OK</string>
