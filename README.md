@@ -81,7 +81,7 @@ The compiled APK will be located in `app/build/outputs/apk/debug/`.
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/fearonin/AnEn/issues).
 
-## 🧩 The Polyglot Ecosystem
+## 🧩 The Poly Ecosystem
 
 **AnEn** is designed for quick, on-the-go capture. But what happens when you want to review, fix, and export those words to Anki?
 
