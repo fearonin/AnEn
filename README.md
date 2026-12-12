@@ -3,9 +3,25 @@
 ![Build Debug APK](https://github.com/fearonin/AnEn/actions/workflows/build.yml/badge.svg)
 ![Android SDK](https://img.shields.io/badge/Android%20SDK-34-green)
 ![Kotlin](https://img.shields.io/badge/Kotlin-1.9.22-blue)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![License](https://img.shields.io/badge/License-GPL--3.0-blue)
 
 **AnEn** is a lightweight, native Android utility designed to help you seamlessly save unfamiliar words in multiple languages while reading in browsers, e-readers, or any other app. It features a non-intrusive overlay and provides flexible, metadata-rich export options compatible with popular flashcard applications.
+
+## 📸 Screenshots
+
+**Main Interface & Export Options**
+<p align="center">
+  <img src="screenshots/main_ui.png" width="250" alt="Main UI" />
+  <img src="screenshots/export.png" width="250" alt="Export Menu" />
+  <img src="screenshots/app_themes.png" width="250" alt="Themes" />
+</p>
+
+**Database Management & Invocation**
+<p align="center">
+  <img src="screenshots/languages.png" width="250" alt="Languages" />
+  <img src="screenshots/sources.png" width="250" alt="Sources" />
+  <img src="screenshots/invocation_methods.png" width="250" alt="Invocation" />
+</p>
 
 ## ✨ Features
 
@@ -39,6 +55,7 @@ To build this project locally, you will need **Android Studio (Hedgehog or newer
 1.  Clone the repository:
    ```bash
    git clone https://github.com/fearonin/AnEn.git
+   ```
 2.  Open the project in Android Studio.
 3.  Let Gradle sync the dependencies.
 4.  Connect your Android device (API 26+) or start an emulator.
@@ -66,4 +83,8 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](LICENSE) file for details.
+
+## 🤝 Credits
+
+Created and maintained by **fearonin**.
