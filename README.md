@@ -81,6 +81,22 @@ The compiled APK will be located in `app/build/outputs/apk/debug/`.
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/fearonin/AnEn/issues).
 
+## 🧩 The Polyglot Ecosystem
+
+**AnEn** is designed for quick, on-the-go capture. But what happens when you want to review, fix, and export those words to Anki?
+
+Meet **[PolyMesher](https://github.com/fearonin/PolyMesher)** — the ultimate desktop companion for your vocabulary.
+
+### Why use both?
+*   **AnEn (Mobile):** Use it seamlessly while reading on your phone to capture unfamiliar words in seconds without breaking your focus.
+*   **PolyMesher (Desktop):** Sync your exported `.txt` files to your PC to validate your cards, fix any missing tabulations (preventing Anki import errors), and visually manage your Note Types.
+
+**The Workflow:**
+1. Read on your phone and capture words with **AnEn**.
+2. Export the `.txt` file to your computer.
+3. Import into **PolyMesher** to validate, deduplicate, and generate perfect Anki-ready files.
+4. Import into Anki with zero errors.
+
 ## 📄 License
 
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the [LICENSE](LICENSE) file for details.
